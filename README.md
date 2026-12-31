@@ -1,30 +1,23 @@
 <div align="center">
 
-<!-- Header Banner: dùng gradient chuẩn, bỏ fadeIn để không mất tên -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4&height=220&section=header&text=Nguyen%20Thanh%20Dat&fontSize=56&fontColor=ffffff&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descSize=18&descAlign=50&descAlignY=62&fontAlign=50&fontAlignY=38" alt="Header" width="100%" />
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=220&section=header&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=38&text=Nguyen%20Thanh%20Dat&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descAlign=50&descAlignY=62&descSize=18" alt="Header" width="100%" />
 
-<!-- Fallback tên lớn: chắc chắn luôn hiện dù ảnh lỗi -->
-<h1>👋 Nguyen Thanh Dat</h1>
-
-<!-- ❄️ Snowfall -->
-<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" alt="Snowfall" />
-
-<!-- Typing Animation ngắn gọn, ít ký tự đặc biệt để không bị timeout -->
+<!-- Tri-lingual Typing Animation (微调了路径与参数以强制刷新 GitHub 缓存) -->
 <a href="https://github.com/NguyenThanhDat2004">
-  <img src="https://readme-typing-svg.demolab.com?size=22&duration=3000&pause=1000&color=00C0FF&center=true&vCenter=true&width=650&height=45&lines=Hi%2C+I%27m+Nguyen+Thanh+Dat+%F0%9F%91%8B;iOS+%C2%B7+Android+%C2%B7+Flutter+%C2%B7+Full-Stack+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00C0FF&center=true&vCenter=true&width=720&height=45&lines=Hi+there%21+%F0%9F%91%8B+I%27m+Nguyen+Thanh+Dat;%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21+%F0%9F%91%8B+%D0%AF+%D0%9D%D0%B3%D1%83%D0%B5%D0%BD+%D0%A2%D1%85%D0%B0%D0%BD%D1%8C+%D0%94%D0%B0%D1%82;Xin+ch%C3%A0o%21+%F0%9F%91%8B+M%C3%ACnh+l%C3%A0+Nguy%E1%BB%85n+Th%C3%A0nh+%C4%90%E1%BA%A1t;iOS+%C2%B7+Android+%C2%B7+Flutter+%C2%B7+Full-Stack+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Language Switcher + Dark/Light Mode Toggle -->
+<!-- Language Switcher Badges -->
 <a href="#-about-me"><img src="https://img.shields.io/badge/🇬🇧_English-00C0FF?style=flat-square" alt="English" /></a>
 <a href="#-обо-мне"><img src="https://img.shields.io/badge/🇷🇺_Русский-00FF88?style=flat-square" alt="Русский" /></a>
 <a href="#-giới-thiệu"><img src="https://img.shields.io/badge/🇻🇳_Tiếng_Việt-7F52FF?style=flat-square" alt="Tiếng Việt" /></a>
-<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/🌓_Toggle_Dark_Mode-181717?style=flat-square&logo=github&logoColor=white" alt="Toggle Dark Mode" /></a>
 
 <br/><br/>
 
-<!-- Compact Social Badges -->
+<!-- Compact Social Badges (使用 flat-square 保持视觉均衡) -->
 <a href="mailto:Catluong801@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/nguyen-thanh-dat-709811284/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/NguyenThanhDat2004"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -44,7 +37,7 @@
 
 ---
 
-## ❄️ ⚡ About Me · Обо мне · Giới thiệu
+## ⚡ About Me · Обо мне · Giới thiệu
 
 <table>
 <tr>
@@ -103,11 +96,9 @@
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" alt="Snow Divider" />
-
 ---
 
-## ❄️ 🛠 Tech Stack · Стек технологий · Công nghệ
+## 🛠 Tech Stack · Стек технологий · Công nghệ
 
 <div align="center">
 
@@ -126,7 +117,7 @@
 
 ---
 
-## ❄️ 🚀 Featured Projects · Проекты · Dự án nổi bật
+## 🚀 Featured Projects · Проекты · Dự án nổi bật
 
 <div align="center">
 
@@ -145,7 +136,7 @@
 
 ---
 
-## ❄️ 📊 GitHub Analytics · Статистика · Thống kê
+## 📊 GitHub Analytics · Статистика · Thống kê
 
 <div align="center">
 
@@ -160,7 +151,7 @@
 
 ---
 
-## ❄️ 📫 Let's Connect · Связаться · Kết nối
+## 📫 Let's Connect · Связаться · Kết nối
 
 <div align="center">
 
@@ -173,9 +164,6 @@
 <a href="https://github.com/NguyenThanhDat2004">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://github.com/settings/appearance">
-  <img src="https://img.shields.io/badge/🌓_Switch_Theme-7F52FF?style=for-the-badge&logo=github&logoColor=white" alt="Switch Theme" />
-</a>
 
 <br/><br/>
 
@@ -183,8 +171,6 @@
 🇷🇺 *«Превращаю идеи в элегантные цифровые решения — строчка за строчкой.»*  
 🇻🇳 *«Biến ý tưởng thành những giải pháp số tinh tế, qua từng dòng code.»*
 
-<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" alt="Snow Footer" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=120&section=footer" alt="Footer" width="100%" />
 
 </div>

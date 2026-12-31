@@ -1,26 +1,35 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=240&section=header&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=38&text=Nguyen%20Thanh%20Dat&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descAlign=50&descAlignY=60&descSize=20" alt="Header" width="100%" />
+<!-- Header Banner (Dark / Light Auto) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=220&section=header&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=38&text=Nguyen%20Thanh%20Dat&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descAlign=50&descAlignY=62&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=220&section=header&fontSize=56&fontColor=0D1117&animation=fadeIn&fontAlign=50&fontAlignY=38&text=Nguyen%20Thanh%20Dat&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descAlign=50&descAlignY=62&descSize=18" alt="Header" width="100%" />
+</picture>
 
-<!-- Tri-lingual Typing Animation -->
-<a href="https://github.com/NguyenThanhDat2004"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=23&duration=2800&pause=900&color=00C0FF&center=true&vCenter=true&width=760&height=45&lines=Hi+there!+%F0%9F%91%8B+I'm+Nguyen+Thanh+Dat;Привет!+%F0%9F%91%8B+Я+Нгуен+Тхань+Дат;Xin+chào!+%F0%9F%91%8B+Mình+là+Nguyễn+Thành+Đạt;iOS+%C2%B7+Android+%C2%B7+Flutter+%C2%B7+Full-Stack+%F0%9F%9A%80" alt="Typing" /></a>
+<!-- ❄️ Snowfall Layer 1 -->
+<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" height="90" alt="Snowfall" />
+
+<!-- Tri-lingual Typing Animation (bỏ custom font để tránh timeout) -->
+<a href="https://github.com/NguyenThanhDat2004">
+  <img src="https://readme-typing-svg.demolab.com?size=21&duration=2800&pause=900&color=00C0FF&center=true&vCenter=true&width=700&height=45&lines=Hi+there!+%F0%9F%91%8B+I'm+Nguyen+Thanh+Dat;%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!+%F0%9F%91%8B+%D0%AF+%D0%9D%D0%B3%D1%83%D0%B5%D0%BD+%D0%A2%D1%85%D0%B0%D0%BD%D1%8C+%D0%94%D0%B0%D1%82;Xin+ch%C3%A0o!+%F0%9F%91%8B+M%C3%ACnh+l%C3%A0+Nguy%E1%BB%85n+Th%C3%A0nh+%C4%90%E1%BA%A1t;iOS+%C2%B7+Android+%C2%B7+Flutter+%C2%B7+Full-Stack+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<!-- Language Switcher Badges -->
+<!-- Language Switcher + Dark/Light Mode Toggle -->
 <a href="#-about-me"><img src="https://img.shields.io/badge/🇬🇧_English-00C0FF?style=flat-square" alt="English" /></a>
 <a href="#-обо-мне"><img src="https://img.shields.io/badge/🇷🇺_Русский-00FF88?style=flat-square" alt="Русский" /></a>
 <a href="#-giới-thiệu"><img src="https://img.shields.io/badge/🇻🇳_Tiếng_Việt-7F52FF?style=flat-square" alt="Tiếng Việt" /></a>
+<a href="https://github.com/settings/appearance"><img src="https://img.shields.io/badge/🌓_Toggle_Dark_Mode-181717?style=flat-square&logo=github&logoColor=white" alt="Toggle Dark Mode" /></a>
 
 <br/><br/>
 
-<!-- Social & Stats Badges -->
-<a href="mailto:Catluong801@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/nguyen-thanh-dat-709811284/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/NguyenThanhDat2004"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://ko-fi.com/thanhdat1609"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
-<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FNguyenThanhDat2004&label=PROFILE%20VIEWS&labelColor=%23181717&countColor=%2300C0FF&style=for-the-badge" alt="Profile views" />
+<!-- Compact Social Badges -->
+<a href="mailto:Catluong801@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/nguyen-thanh-dat-709811284/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/NguyenThanhDat2004"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://ko-fi.com/thanhdat1609"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FNguyenThanhDat2004&label=PROFILE%20VIEWS&labelColor=%23181717&countColor=%2300C0FF&style=flat-square" alt="Profile views" />
 
 <br/><br/>
 
@@ -35,13 +44,13 @@
 
 ---
 
-## ⚡ About Me · Обо мне · Giới thiệu
+## ❄️ ⚡ About Me · Обо мне · Giới thiệu
 
 <table>
 <tr>
 <td width="62%" valign="top">
 
-<a name="-about-me"></a>
+<a id="-about-me"></a>
 <details open>
 <summary><b>🇬🇧 English</b></summary>
 <br/>
@@ -55,7 +64,7 @@
 
 </details>
 
-<a name="-обо-мне"></a>
+<a id="-обо-мне"></a>
 <details>
 <summary><b>🇷🇺 Русский</b></summary>
 <br/>
@@ -69,7 +78,7 @@
 
 </details>
 
-<a name="-giới-thiệu"></a>
+<a id="-giới-thiệu"></a>
 <details>
 <summary><b>🇻🇳 Tiếng Việt</b></summary>
 <br/>
@@ -93,17 +102,18 @@
 </td>
 </tr>
 </table>
+
+<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" height="60" alt="Snow Divider" />
+
 ---
 
-## 🛠 Tech Stack · Стек технологий · Công nghệ
+## ❄️ 🛠 Tech Stack · Стек технологий · Công nghệ
 
 <div align="center">
 
 **📱 Mobile Development · Мобильная разработка**
 
-<img src="https://skillicons.dev/icons?i=swift,flutter,dart,kotlin&theme=dark&perline=4" height="48" alt="Mobile stack left" />
-<img src="https://github.com/user-attachments/assets/59312cec-e61b-40c6-a53b-95bcb0656e98" height="48" alt="Android" />
-<img src="https://skillicons.dev/icons?i=apple&theme=dark&perline=1" height="48" alt="Mobile stack right" />
+<img src="https://skillicons.dev/icons?i=swift,flutter,dart,kotlin,android,apple&theme=dark&perline=6" height="48" alt="Mobile stack" />
 
 <br/><br/>
 
@@ -116,7 +126,7 @@
 
 ---
 
-## 🚀 Featured Projects · Проекты · Dự án nổi bật
+## ❄️ 🚀 Featured Projects · Проекты · Dự án nổi bật
 
 <div align="center">
 
@@ -135,12 +145,19 @@
 
 ---
 
-## 📊 GitHub Analytics · Статистика · Thống kê
+## ❄️ 📊 GitHub Analytics · Статистика · Thống kê
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NguyenThanhDat2004&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C0FF&icon_color=00FF88&text_color=E6EDF3" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NguyenThanhDat2004&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C0FF&text_color=E6EDF3&hide=html,css,scss&langs_count=8" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NguyenThanhDat2004&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NguyenThanhDat2004&theme=default" alt="GitHub stats" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NguyenThanhDat2004&theme=tokyonight&exclude=html,css,scss" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NguyenThanhDat2004&theme=default&exclude=html,css,scss" alt="Top languages" />
+</picture>
 
 <br/><br/>
 
@@ -150,7 +167,7 @@
 
 ---
 
-## 📫 Let's Connect · Связаться · Kết nối
+## ❄️ 📫 Let's Connect · Связаться · Kết nối
 
 <div align="center">
 
@@ -163,12 +180,17 @@
 <a href="https://github.com/NguyenThanhDat2004">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
+<a href="https://github.com/settings/appearance">
+  <img src="https://img.shields.io/badge/🌓_Switch_Theme-7F52FF?style=for-the-badge&logo=github&logoColor=white" alt="Switch Theme" />
+</a>
 
 <br/><br/>
 
 🇬🇧 *"Turning ideas into elegant digital solutions, one line of code at a time."*  
 🇷🇺 *«Превращаю идеи в элегантные цифровые решения — строчка за строчкой.»*  
 🇻🇳 *«Biến ý tưởng thành những giải pháp số tinh tế, qua từng dòng code.»*
+
+<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" height="70" alt="Snow Footer" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=120&section=footer" alt="Footer" width="100%" />
 

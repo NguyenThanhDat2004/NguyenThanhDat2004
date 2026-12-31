@@ -1,17 +1,17 @@
 <div align="center">
 
-<!-- Header Banner (Dark / Light Auto) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=220&section=header&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=38&text=Nguyen%20Thanh%20Dat&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descAlign=50&descAlignY=62&descSize=18" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=220&section=header&fontSize=56&fontColor=0D1117&animation=fadeIn&fontAlign=50&fontAlignY=38&text=Nguyen%20Thanh%20Dat&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descAlign=50&descAlignY=62&descSize=18" alt="Header" width="100%" />
-</picture>
+<!-- Header Banner: dùng gradient chuẩn, bỏ fadeIn để không mất tên -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4&height=220&section=header&text=Nguyen%20Thanh%20Dat&fontSize=56&fontColor=ffffff&desc=iOS%20%7C%20Android%20%7C%20Flutter%20%7C%20Full-Stack&descSize=18&descAlign=50&descAlignY=62&fontAlign=50&fontAlignY=38" alt="Header" width="100%" />
 
-<!-- ❄️ Snowfall Layer 1 -->
-<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" height="90" alt="Snowfall" />
+<!-- Fallback tên lớn: chắc chắn luôn hiện dù ảnh lỗi -->
+<h1>👋 Nguyen Thanh Dat</h1>
 
-<!-- Tri-lingual Typing Animation (bỏ custom font để tránh timeout) -->
+<!-- ❄️ Snowfall -->
+<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" alt="Snowfall" />
+
+<!-- Typing Animation ngắn gọn, ít ký tự đặc biệt để không bị timeout -->
 <a href="https://github.com/NguyenThanhDat2004">
-  <img src="https://readme-typing-svg.demolab.com?size=21&duration=2800&pause=900&color=00C0FF&center=true&vCenter=true&width=700&height=45&lines=Hi+there!+%F0%9F%91%8B+I'm+Nguyen+Thanh+Dat;%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!+%F0%9F%91%8B+%D0%AF+%D0%9D%D0%B3%D1%83%D0%B5%D0%BD+%D0%A2%D1%85%D0%B0%D0%BD%D1%8C+%D0%94%D0%B0%D1%82;Xin+ch%C3%A0o!+%F0%9F%91%8B+M%C3%ACnh+l%C3%A0+Nguy%E1%BB%85n+Th%C3%A0nh+%C4%90%E1%BA%A1t;iOS+%C2%B7+Android+%C2%B7+Flutter+%C2%B7+Full-Stack+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?size=22&duration=3000&pause=1000&color=00C0FF&center=true&vCenter=true&width=650&height=45&lines=Hi%2C+I%27m+Nguyen+Thanh+Dat+%F0%9F%91%8B;iOS+%C2%B7+Android+%C2%B7+Flutter+%C2%B7+Full-Stack+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -103,7 +103,7 @@
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" height="60" alt="Snow Divider" />
+<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" alt="Snow Divider" />
 
 ---
 
@@ -149,15 +149,8 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NguyenThanhDat2004&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NguyenThanhDat2004&theme=default" alt="GitHub stats" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NguyenThanhDat2004&theme=tokyonight&exclude=html,css,scss" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NguyenThanhDat2004&theme=default&exclude=html,css,scss" alt="Top languages" />
-</picture>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NguyenThanhDat2004&theme=tokyonight" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NguyenThanhDat2004&theme=tokyonight&exclude=html,css,scss" alt="Top languages" />
 
 <br/><br/>
 
@@ -190,8 +183,8 @@
 🇷🇺 *«Превращаю идеи в элегантные цифровые решения — строчка за строчкой.»*  
 🇻🇳 *«Biến ý tưởng thành những giải pháp số tinh tế, qua từng dòng code.»*
 
-<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" height="70" alt="Snow Footer" />
+<img src="https://raw.githubusercontent.com/NguyenThanhDat2004/NguyenThanhDat2004/main/snow.svg" width="100%" alt="Snow Footer" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00C0FF,00ff88,7F52FF&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4&height=120&section=footer" alt="Footer" width="100%" />
 
 </div>
